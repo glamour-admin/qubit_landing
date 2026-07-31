@@ -74,7 +74,7 @@ const jsonLd = {
       logo: `${SITE_URL}/logos/logo-icon.svg`,
       description:
         "Custom software, mobile apps (Android/Flutter), Spring Boot backends, AI automation, and technical consulting.",
-      email: "contact@qubitinnovations.com",
+      email: "contact@qubit-innovations.com",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Tunis",

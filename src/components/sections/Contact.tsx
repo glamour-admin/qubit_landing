@@ -229,10 +229,10 @@ export default function Contact() {
               <li className="flex items-center gap-3 text-navy-deep/70">
                 <Mail className="h-5 w-5 shrink-0 text-navy" aria-hidden="true" />
                 <a
-                  href="mailto:contact@qubitinnovations.com"
+                  href="mailto:contact@qubit-innovations.com"
                   className="transition-colors hover:text-navy"
                 >
-                  contact@qubitinnovations.com
+                  contact@qubit-innovations.com
                 </a>
               </li>
               <li className="flex items-center gap-3 text-navy-deep/70">

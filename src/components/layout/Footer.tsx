@@ -82,10 +82,10 @@ export default function Footer() {
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 text-cyan-qubit" aria-hidden="true" />
                 <a
-                  href="mailto:contact@qubitinnovations.com"
+                  href="mailto:contact@qubit-innovations.com"
                   className="transition-colors hover:text-cyan-qubit"
                 >
-                  contact@qubitinnovations.com
+                  contact@qubit-innovations.com
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
